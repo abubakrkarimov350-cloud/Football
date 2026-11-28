@@ -1,0 +1,166 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #111827;
+  color: white;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 50px 20px;
+}
+
+.container {
+  max-width: 700px;
+  margin: 0 auto;
+  background: #1f2937;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 30px;
+}
+
+.add-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.add-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 13px;
+  border: 1px solid #4b5563;
+  border-radius: 10px;
+  background: #111827;
+  color: white;
+  font-size: 16px;
+  outline: none;
+}
+
+.add-form input:focus {
+  border-color: #3b82f6;
+}
+
+button {
+  border: none;
+  border-radius: 9px;
+  padding: 11px 15px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.1);
+}
+
+.add-btn {
+  background: #2563eb;
+  color: white;
+  font-weight: bold;
+}
+
+.filter-btn {
+  background: #374151;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.filter-btn.active {
+  background: #eab308;
+  color: #111827;
+}
+
+.game-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.game-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  background: #374151;
+  padding: 15px;
+  border-radius: 12px;
+  border: 1px solid #4b5563;
+}
+
+.game-name {
+  font-size: 18px;
+  font-weight: bold;
+  overflow-wrap: anywhere;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.edit-btn {
+  background: #f59e0b;
+}
+
+.star-btn {
+  background: #eab308;
+  color: #111827;
+  font-size: 20px;
+}
+
+.delete-btn {
+  background: #dc2626;
+}
+
+.empty {
+  text-align: center;
+  padding: 35px 10px;
+  color: #9ca3af;
+}
+
+.count {
+  text-align: center;
+  color: #9ca3af;
+  margin-top: 25px;
+}
+
+@media (max-width: 500px) {
+  .container {
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  .add-form {
+    flex-direction: column;
+  }
+
+  .game-card {
+    flex-wrap: wrap;
+  }
+
+  .actions {
+    width: 100%;
+  }
+
+  .actions button {
+    flex: 1;
+  }
+}
